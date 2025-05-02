@@ -1,0 +1,3 @@
+Artificial Intelligence (AI) is a branch of computer science that focuses on creating machines and software that can think, learn, and make decisions like humans. AI systems use data to recognize patterns, solve problems, and improve their performance over time. Common examples include voice assistants like Siri, facial recognition, and self-driving cars.
+
+There are different types of AI, from basic programs that follow rules to advanced systems that can learn on their own (called machine learning). AI is used in many areas such as healthcare, education, business, and entertainment to make tasks faster and more efficient. As AI continues to grow, it raises important questions about ethics, jobs, and privacy.
