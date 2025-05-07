@@ -1,1 +1,0 @@
-High level programming languages are closer to human language, such as python, allowing them to be viewed and debugged easier since they are human-readable. 

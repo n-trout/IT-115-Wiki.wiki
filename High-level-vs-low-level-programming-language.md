@@ -1,0 +1,3 @@
+High level programming languages are closer to human language, allowing them to be viewed and debugged easier since they are human-readable. They are also very versatile, often being able to be moved between devices with little to no difficulty. Some well known examples include Python, Java, and JavaScript
+
+On the other hand, low level programming languages are closer to what a machine reads and are unique for the certain type of hardware being programmed. This level allows programmers to interact directly with the machine with little to no execution delay. Assembly and Machine code are the two "true" low level programming languages.
